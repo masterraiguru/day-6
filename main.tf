@@ -10,7 +10,7 @@ resource "aws_subnet" "name" {
   cidr_block = "10.0.0.0/25"
 }
 resource "aws_s3_bucket" "name" {
-  bucket = "Routkkksgit"
+  bucket = "routkkksgit"
 
   tags = {
     Name        = "Project-S3-Bucket"
